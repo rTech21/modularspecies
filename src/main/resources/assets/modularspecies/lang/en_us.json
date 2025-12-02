@@ -1,0 +1,13 @@
+{
+  "itemGroup.modularspecies": "Example Mod Tab",
+  "block.modularspecies.example_block": "Example Block",
+  "item.modularspecies.example_item": "Example Item",
+
+  "modularspecies.configuration.title": "Modular Species Configs",
+  "modularspecies.configuration.section.modularspecies.common.toml": "Modular Species Configs",
+  "modularspecies.configuration.section.modularspecies.common.toml.title": "Modular Species Configs",
+  "modularspecies.configuration.items": "Item List",
+  "modularspecies.configuration.logDirtBlock": "Log Dirt Block",
+  "modularspecies.configuration.magicNumberIntroduction": "Magic Number Text",
+  "modularspecies.configuration.magicNumber": "Magic Number"
+}
